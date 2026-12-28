@@ -56,45 +56,10 @@ I'm a student dev who loves building software, making UIs, and creating tools fo
 
 ---
 
-# Featured Projects
-
-## [Nova Resolve IDE](https://github.com/Draco12191712-VivaanBobade/Nova-ResolveIDE)
-
-A modern & open-source IDE built for game modding.
-
-**Planned Features**
-
-- Lots of IntelliSense
-- Support for dozens of moddable games
-- Powerful Extension API
-- Real-time collaboration
-- Modern Liquid Glass interface
-- Git & GitHub integration
-
----
-
-## Icon Palette
-
-A macOS application that lets you permanently assign custom icons to specific file extensions.
-
----
-
-## Immersive Machinery Bedrock Port
-
-Immersive Machinery brings a collection of rustic machines to Minecraft: Bedrock Edition, allowing you to transport, mine, and automate with a design that blends seamlessly into the vanilla game. Original by Conczin.
-
----
-
-## BunnyCare
-
-An app for macOS dedicated to keeping health records and tabs on *your* pet rabbit.
-
----
-
 # Interests
 
 - Software Development
-- Game Modding
+- Game Modding (Especially MCSM)
 - Making Desktop Apps
 - Graphics
 - Electronics
